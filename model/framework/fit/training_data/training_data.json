@@ -1,0 +1,42 @@
+{
+  "eos_id": "eos7ike",
+  "slug": "entry-rules",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "endpoints": [
+    {
+      "name": "rb",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "5 rotatable bonds or fewer; an eNTRy rule, nothing fitted.",
+      "evidence": "Limits from Richter et al. 2017, who set them after measuring accumulation in E. coli; December 2026 review of main.py",
+      "confidence": "high"
+    },
+    {
+      "name": "glob",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "Globularity of 0.25 or less; an eNTRy rule, nothing fitted.",
+      "evidence": "Limits from Richter et al. 2017, who set them after measuring accumulation in E. coli; December 2026 review of main.py",
+      "confidence": "high"
+    },
+    {
+      "name": "primary_amine",
+      "status": "no_training_set",
+      "reason_code": "rules",
+      "reason": "Substructure pattern for a primary amine; an eNTRy rule, nothing fitted.",
+      "evidence": "Limits from Richter et al. 2017, who set them after measuring accumulation in E. coli; December 2026 review of main.py",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and coverage table)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
